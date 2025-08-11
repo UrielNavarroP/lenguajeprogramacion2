@@ -1,0 +1,35 @@
+create database Coppel 
+Go
+
+use Coppel
+
+create table Centro (
+noCentro int,
+nombrecentro varchar(50),
+ciudad varchar(50)
+);
+
+create table Directivo (
+noempleado int,
+numcentro varchar(50),
+prestacion varchar(50)
+);
+
+create table Empleado (
+noEmpleado int,
+nombre varchar(40),
+apellidop varchar(40),
+apellidom varchar(40),
+fechnac varchar(20),
+RFC varchar(30),
+centro varchar(30),
+puesto varchar(30),
+descripcionpuesto varchar(50),
+directivo varchar(20)
+);
+
+create table puesto (
+nopuesto int,
+puesto varchar(20),
+descripcionpuesto varchar(30)
+);
